@@ -6,7 +6,7 @@ Community and mid-tier banks run on deposits. They take in low-cost money from c
 
 That model is under pressure. Neobanks and big banks are winning the new checking accounts, and deposits got more expensive when interest rates went up. Every new customer matters more than it used to.
 
-But online account opening leaks customers in two places. Some applicants give up halfway through the form. Others finish, get flagged by an identity check, and sit in a manual review queue for days. At more than a quarter of banks and credit unions, over half of online applications are abandoned (Jack Henry).
+But online account opening leaks customers in two places. Some applicants give up halfway through the form. Others finish, get flagged by an identity check, and sit in a manual review queue for days. At more than a quarter of banks and credit unions, over half of online applications are abandoned.
 
 Picture Maria. She applies Monday night, misses one of the "which of these addresses have you lived at?" questions, and lands in the review queue. By Wednesday nobody has contacted her, so she opens a Chime account in five minutes. The bank never knew how close it came.
 
